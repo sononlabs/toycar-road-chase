@@ -4,7 +4,7 @@
 
 **바로 하기: https://sononlabs.github.io/toycar-road-chase/**
 
-![차량 사이를 달리는 RC카](media/play.webp)
+![집 앞에서 도로로 나가는 RC카](media/play.webp)
 
 ## 조작
 
